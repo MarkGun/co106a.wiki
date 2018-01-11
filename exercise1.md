@@ -1,1 +1,1 @@
-![](co106a/photos/1.jpg)
+![](https://github.com/MarkGun/co106a/blob/master/photos/1.jpg?raw=true)
