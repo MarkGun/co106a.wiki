@@ -1,2 +1,2 @@
-Welcome to the co106a wiki!
+以下放置筆記內容
 [EX1](exercise1)
